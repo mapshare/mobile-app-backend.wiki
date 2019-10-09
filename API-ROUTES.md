@@ -274,7 +274,7 @@ The documentation below outlines how to use the routes contained in this API.
 
 # Users
 [Back to top](#Welcome)
-> **WARNING**: ADMIN USE ONLY: SHOULD CREATE A USER THROUGH auth/register
+> **WARNING**: SHOULD CREATE A USER THROUGH auth/register
 
 ## GET - "/users"
     Get all users, this will return a JSON array of users.
