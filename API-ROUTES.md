@@ -2,6 +2,7 @@
 The documentation below outlines how to use the routes contained in this API.
 
  ## Links to each section
+- [Authentication](#Authentication)
 - [Groups](#Groups)
 - [Group Roles](#Group-Roles)
 - [Users](#Users)
@@ -10,21 +11,41 @@ The documentation below outlines how to use the routes contained in this API.
 - [Group Feed](#Group-Feed)
 - [Group Marks](#Group-Marks)
 
+# Authentication
+[Back to top](#Welcome)
+## POST - "/register"
+    Registers a new user. Return's true if successfull.
+    
+    Http Request Body
+    {
+        "userEmail": "",
+        "userFirstName": "",
+        "userLastName": "",
+        "userPassword": ""
+    }
+
+## POST - "/login"
+    Login a user and return token in the response header under the name "authentication".
+    
+    Http Request Body
+    {
+        "userEmail": "",
+        "userPassword": ""
+    }
+
 # Groups
 [Back to top](#Welcome)
 ## GET - "/groups"
     Gets all groups, returns a JSON array of all the groups.
 
 ## GET - /groups/:groupId
-    Get group by id, returns a JSON Object of the selected group.
+    Get group by id, returns a JSON object of the selected group.
 
 ## POST - "/groups"
-    Add group by sending a JSON object in the body.
+    Add a group by sending a JSON object in the body.
     
     Http Request Body
     {
-        "userId": testUserId,
-        "groupRole": testGroupRoleId,
         "groupName": "Test Group"
     }
 
@@ -33,10 +54,9 @@ The documentation below outlines how to use the routes contained in this API.
     
     Http Request Body
     {
-        "userId": testUserId,
-        "groupRole": testGroupRoleId,
         "groupName": "Test Group"
     }
+
 ## DELETE - "/groups/:groupId"
     Delete group by sending the group id.
 
@@ -45,8 +65,7 @@ The documentation below outlines how to use the routes contained in this API.
 
     Http Request Body
     {
-        "newGroupMember": userId,
-        "groupRole": groupRoleId
+        "newGroupMember": userId
     }
 
 ## POST - "/groups/:groupId/event/:eventId"
@@ -274,16 +293,12 @@ The documentation below outlines how to use the routes contained in this API.
 
 # Users
 [Back to top](#Welcome)
-> **WARNING**: SHOULD CREATE A USER THROUGH auth/register
 
-## GET - "/users"
-    Get all users, this will return a JSON array of users.
+## GET - "/user"
+    Get user account information using JWT for identification, this will return the JSON object for the user.
 
-## GET - "/users/:id"
-    Get user account information by id, this will return the JSON object for the user.
-
-## POST - "/users"
-    Create a user by sending a JSON object in the body.
+## PUT - "/user"
+    Update the user using JWT for identification, by sending a JSON object in the body.
     {
         "userEmail": "",
         "userFirstName": "",
@@ -293,19 +308,8 @@ The documentation below outlines how to use the routes contained in this API.
         "userImages": [{ "userImageData": "", "userImageContentType": "" }]
     }
 
-## PUT - "/users/:id"
-    Update user by its id, by sending a JSON object in the body.
-    {
-        "userEmail": "",
-        "userFirstName": "",
-        "userLastName": "",
-        "userPassword": "",
-        "googleId": "",
-        "userImages": [{ "userImageData": "", "userImageContentType": "" }]
-    }
-
-## DELETE - "/users/:id"
-    Delete user by sending the users id, returns deleted user JSON object.
+## DELETE - "/user"
+    Delete user using JWT for identification, returns deleted user JSON object.
 
 
 # Group Member
