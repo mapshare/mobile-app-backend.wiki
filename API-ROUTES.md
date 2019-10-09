@@ -11,7 +11,7 @@ The documentation below outlines how to use the routes contained in this API.
 - [Group Marks](#Group-Marks)
 
 # Groups
-[Back to top](#Groups)
+[Back to top](#Welcome)
 ## GET - "/groups"
     Gets all groups, returns a JSON array of all the groups.
 
@@ -244,7 +244,7 @@ The documentation below outlines how to use the routes contained in this API.
     delete Group Member From Chat Room, returns the chatRoom JSON object.
 
 # Group Roles
-[Back to top](#Groups)
+[Back to top](#Welcome)
 ## GET - "/groupRoles"
     Get all groupRoles, this will return a JSON array of groupRoles.
 
@@ -273,7 +273,7 @@ The documentation below outlines how to use the routes contained in this API.
 
 
 # Users
-[Back to top](#Groups)
+[Back to top](#Welcome)
 > **WARNING**: ADMIN USE ONLY: SHOULD INTERACT WITH GROUP MEMBER THROUGH AUTH
 
 ## GET - "/users"
@@ -309,7 +309,7 @@ The documentation below outlines how to use the routes contained in this API.
 
 
 # Group Member
-[Back to top](#Groups)
+[Back to top](#Welcome)
 > **WARNING**: ADMIN USE ONLY: SHOULD INTERACT WITH GROUP MEMBER THROUGH GROUP
 
 ## GET - "/groupMember"
@@ -340,7 +340,7 @@ The documentation below outlines how to use the routes contained in this API.
 
 
 # Group Events
-[Back to top](#Groups)
+[Back to top](#Welcome)
 > **WARNING**: ADMIN USE ONLY: SHOULD INTERACT WITH GROUP EVENTS THROUGH GROUP
 
 ## GET - "/groupEvent"
@@ -372,7 +372,7 @@ The documentation below outlines how to use the routes contained in this API.
 
 
 # Group Feed
-[Back to top](#Groups)
+[Back to top](#Welcome)
 > **WARNING**: ADMIN USE ONLY: SHOULD INTERACT WITH GROUP FEED THROUGH GROUP
 
 ## GET - "/groupFeed"
@@ -406,7 +406,7 @@ The documentation below outlines how to use the routes contained in this API.
 
 
 # Group Marks
-[Back to top](#Groups)
+[Back to top](#Welcome)
 > **WARNING**: ADMIN USE ONLY: SHOULD INTERACT WITH GROUP MARKS THROUGH GROUP
 
 ## GET - "/groupMark"
