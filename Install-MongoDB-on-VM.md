@@ -69,7 +69,9 @@ in case you enabled the ufw run the following command to disabled it:
 sudo ufw disable
 ### Configure Port
 * Open the MongoDB config file to configure the Port to * and also comment bind_ip which restricts MongoDB connections to local
-sudo nano /etc/mongodb.conf 
+
+`sudo nano /etc/mongodb.conf `
+
 Note: * Represents the Forwarded Port provided by Seneca. (Check Backboard)
  
 ![Image1](https://user-images.githubusercontent.com/28571973/66283573-f6cc5900-e891-11e9-8303-9e6ee48989bd.jpg)
