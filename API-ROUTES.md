@@ -1,5 +1,6 @@
 # Welcome
 The documentation below outlines how to use the routes contained in this API.
+http://myvmlab.senecacollege.ca:6556/api + (/ROUTE_NAME)
 
  ## Links to each section
 - [Authentication](#Authentication)
